@@ -119,7 +119,7 @@ https://t.me/proxy?server=1.2.3.4&port=443&secret=abc123
 
 ```bash
 pip install pyinstaller requests
-pyinstaller --onefile --noconsole --name proxy_scanner proxy_scanner.py
+pyinstaller --onefile --name proxy_scanner proxy_scanner.py
 ```
 
 Готовый `proxy_scanner.exe` появится в папке `dist/`.
